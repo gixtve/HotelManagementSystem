@@ -31,7 +31,7 @@ namespace HotelSystem
             string sql = @"
         SELECT 
             [ФИО Клиента],
-            FORMAT(DATEADD(day, 1, Б.Дата_заезда), 'dd.MM.yyyy HH:mm') AS [Дата заезда]
+            FORMAT(Дата_заезда, 'dd.MM.yyyy HH:mm') AS [Дата заезда],
             FORMAT(Дата_выезда, 'dd.MM.yyyy HH:mm') AS [Дата выезда],
             Номер_комнаты AS Номер,
             Категория,
@@ -49,7 +49,7 @@ namespace HotelSystem
 
             dgvHistory.DataSource = DB.GetTable(sql, pars);
 
-            
+
             if (dgvHistory.Columns["Статус"] != null)
             {
                 foreach (DataGridViewRow row in dgvHistory.Rows)

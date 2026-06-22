@@ -3,19 +3,39 @@
   "WorkspaceRootPath": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\clienthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:clienthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\receptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:receptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\roomsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:roomsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\reportdata2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\reportdata2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:reportdata2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -27,20 +47,8 @@
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:RoomsForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\reportdata1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\reportdata1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:reportdata1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:ReceptionForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,10 +63,6 @@
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:ClientManagerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:ClientHistoryForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:CategoriesForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -71,19 +75,15 @@
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:AdminForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\addserviceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\addserviceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:addserviceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:checkform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -91,7 +91,7 @@
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:clienthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:addserviceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -103,7 +103,7 @@
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:ReceptionForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|c:\\users\\svetl\\source\\repos\\hotelsystem\\reportpopularity.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "AbsoluteMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|C:\\Users\\svetl\\source\\repos\\HotelSystem\\reportpopularity.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
       "RelativeMoniker": "D:0:0:{0FF0B78C-0504-431B-9883-0159578C7364}|HotelSystem.csproj|solutionrelative:reportpopularity.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
     },
     {
@@ -134,7 +134,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -146,82 +146,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ReportData2.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData2.cs",
-              "RelativeDocumentMoniker": "ReportData2.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData2.cs",
-              "RelativeToolTip": "ReportData2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T18:50:29.481Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReportData1.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData1.cs",
-              "RelativeDocumentMoniker": "ReportData1.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData1.cs",
-              "RelativeToolTip": "ReportData1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T10:16:41.9Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "RoomsForm.cs",
+              "Title": "RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs",
               "RelativeDocumentMoniker": "RoomsForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs*",
-              "RelativeToolTip": "RoomsForm.cs*",
-              "ViewState": "AgIAAAwBAAAAAAAAAAAkwBEBAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T12:32:01.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T12:29:44.086Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs",
-              "RelativeDocumentMoniker": "CheckForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T16:54:21.925Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs",
-              "RelativeDocumentMoniker": "AdminForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T12:16:51.49Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs",
-              "RelativeDocumentMoniker": "RoomsForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "RoomsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T12:29:44.086Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "ReportData.cs",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData.cs",
               "RelativeDocumentMoniker": "ReportData.cs",
@@ -229,129 +165,190 @@
               "RelativeToolTip": "ReportData.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T08:50:59.407Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ReceptionForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs",
-              "RelativeDocumentMoniker": "ReceptionForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs*",
-              "RelativeToolTip": "ReceptionForm.cs*",
-              "ViewState": "AgIAACcAAAAAAAAAAAAYwBQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T12:49:50.75Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs*",
-              "RelativeToolTip": "Form1.cs*",
-              "ViewState": "AgIAADMAAAAAAAAAAADwvzgAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:23:51.199Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "EmployeesForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs",
-              "RelativeDocumentMoniker": "EmployeesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs*",
-              "RelativeToolTip": "EmployeesForm.cs*",
-              "ViewState": "AgIAADkBAAAAAAAAAAAkwD0BAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T13:47:17.779Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CorpsForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs",
-              "RelativeDocumentMoniker": "CorpsForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs*",
-              "RelativeToolTip": "CorpsForm.cs*",
-              "ViewState": "AgIAAJUAAAAAAAAAAAAgwM8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T09:07:42.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-21T08:50:59.407Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ServicesForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs",
-              "RelativeDocumentMoniker": "ServicesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs*",
-              "RelativeToolTip": "ServicesForm.cs*",
-              "ViewState": "AgIAAEoBAAAAAAAAAAAowF8BAAAIAAAAAAAAAA==",
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswDgAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T12:44:53.393Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:23:51.199Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ClientManagerForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientManagerForm.cs",
-              "RelativeDocumentMoniker": "ClientManagerForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientManagerForm.cs*",
-              "RelativeToolTip": "ClientManagerForm.cs*",
-              "ViewState": "AgIAACkAAAAAAAAAAAAuwFcAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T13:00:05.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 0,
               "Title": "ClientHistoryForm.cs",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs",
               "RelativeDocumentMoniker": "ClientHistoryForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs*",
-              "RelativeToolTip": "ClientHistoryForm.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAMAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs",
+              "RelativeToolTip": "ClientHistoryForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwCEAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-17T17:36:37.722Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CategoriesForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs",
-              "RelativeDocumentMoniker": "CategoriesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs*",
-              "RelativeToolTip": "CategoriesForm.cs*",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAANoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "ReceptionForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs",
+              "RelativeDocumentMoniker": "ReceptionForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs",
+              "RelativeToolTip": "ReceptionForm.cs",
+              "ViewState": "AgIAAAcCAAAAAAAAAAAuwBQAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T09:26:12.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-04T12:49:50.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs",
+              "RelativeDocumentMoniker": "CheckForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CheckForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:54:21.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs",
+              "RelativeDocumentMoniker": "DB.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs",
+              "RelativeToolTip": "DB.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:21:17.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AdminForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:16:51.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RoomsForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs",
+              "RelativeDocumentMoniker": "RoomsForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\RoomsForm.cs",
+              "RelativeToolTip": "RoomsForm.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAkwBEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:32:01.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportData1.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData1.cs",
+              "RelativeDocumentMoniker": "ReportData1.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData1.cs",
+              "RelativeToolTip": "ReportData1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:16:41.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportData2.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData2.cs",
+              "RelativeDocumentMoniker": "ReportData2.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportData2.cs",
+              "RelativeToolTip": "ReportData2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T18:50:29.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeesForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs",
+              "RelativeDocumentMoniker": "EmployeesForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs",
+              "RelativeToolTip": "EmployeesForm.cs",
+              "ViewState": "AgIAADkBAAAAAAAAAAAkwD0BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T13:47:17.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CorpsForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs",
+              "RelativeDocumentMoniker": "CorpsForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs",
+              "RelativeToolTip": "CorpsForm.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAgwM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T09:07:42.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServicesForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs",
+              "RelativeDocumentMoniker": "ServicesForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs",
+              "RelativeToolTip": "ServicesForm.cs",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAowF8BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:44:53.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientManagerForm.cs",
+              "RelativeDocumentMoniker": "ClientManagerForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientManagerForm.cs",
+              "RelativeToolTip": "ClientManagerForm.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwFcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:00:05.837Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "AdminForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs",
-              "RelativeDocumentMoniker": "AdminForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs*",
-              "RelativeToolTip": "AdminForm.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAIAAAAAAAAAA==",
+              "Title": "CategoriesForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs",
+              "RelativeDocumentMoniker": "CategoriesForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs",
+              "RelativeToolTip": "CategoriesForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAANoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T12:19:34.965Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T09:26:12.088Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AdminForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.cs",
+              "RelativeToolTip": "AdminForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:19:34.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "AdminForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AdminForm.Designer.cs",
               "RelativeDocumentMoniker": "AdminForm.Designer.cs",
@@ -359,12 +356,11 @@
               "RelativeToolTip": "AdminForm.Designer.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAYwC4BAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T14:18:25.079Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T14:18:25.079Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "AddServiceForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.Designer.cs",
               "RelativeDocumentMoniker": "AddServiceForm.Designer.cs",
@@ -372,34 +368,19 @@
               "RelativeToolTip": "AddServiceForm.Designer.cs",
               "ViewState": "AgIAAJYAAAAAAAAAAAAYwEYAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T14:43:59.866Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "CheckForm.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs",
-              "RelativeDocumentMoniker": "CheckForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs*",
-              "RelativeToolTip": "CheckForm.cs*",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAjwBkAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T17:01:17.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-21T14:43:59.866Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "DB.cs",
-              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs",
-              "RelativeDocumentMoniker": "DB.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\DB.cs*",
-              "RelativeToolTip": "DB.cs*",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAwDcAAAAIAAAAAAAAAA==",
+              "Title": "CheckForm.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs",
+              "RelativeDocumentMoniker": "CheckForm.cs",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CheckForm.cs",
+              "RelativeToolTip": "CheckForm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAjwBkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:21:17.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-21T17:01:17.345Z"
             },
             {
               "$type": "Document",
@@ -407,12 +388,11 @@
               "Title": "AddServiceForm.cs",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs",
               "RelativeDocumentMoniker": "AddServiceForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs*",
-              "RelativeToolTip": "AddServiceForm.cs*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs",
+              "RelativeToolTip": "AddServiceForm.cs",
               "ViewState": "AgIAACEBAAAAAAAAAADwvwkBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T13:27:16.922Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-21T13:27:16.922Z"
             },
             {
               "$type": "Document",
@@ -420,11 +400,10 @@
               "Title": "ClientHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs",
               "RelativeDocumentMoniker": "ClientHistoryForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "ClientHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ClientHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ClientHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T17:31:33.222Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-17T17:31:33.222Z"
             },
             {
               "$type": "Document",
@@ -432,11 +411,10 @@
               "Title": "AddServiceForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs",
               "RelativeDocumentMoniker": "AddServiceForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "AddServiceForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\AddServiceForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AddServiceForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T13:11:09.525Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-21T13:11:09.525Z"
             },
             {
               "$type": "Document",
@@ -444,11 +422,10 @@
               "Title": "ReceptionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs",
               "RelativeDocumentMoniker": "ReceptionForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "ReceptionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReceptionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ReceptionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T12:39:10.745Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-04T12:39:10.745Z"
             },
             {
               "$type": "Document",
@@ -460,8 +437,7 @@
               "RelativeToolTip": "ReceptionForm.Designer.cs",
               "ViewState": "AgIAAJgBAAAAAAAAAADwv58BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T13:32:15.845Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-08T13:32:15.845Z"
             },
             {
               "$type": "Document",
@@ -472,8 +448,7 @@
               "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ReportPopularity.rdlc [\u041F\u0440\u043E\u0435\u043A\u0442]",
               "RelativeToolTip": "ReportPopularity.rdlc [\u041F\u0440\u043E\u0435\u043A\u0442]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
-              "WhenOpened": "2026-06-21T10:14:14.466Z",
-              "EditorCaption": " [\u041F\u0440\u043E\u0435\u043A\u0442]"
+              "WhenOpened": "2026-06-21T10:14:14.466Z"
             },
             {
               "$type": "Document",
@@ -481,11 +456,10 @@
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:16:51.051Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-01T15:16:51.051Z"
             },
             {
               "$type": "Document",
@@ -493,11 +467,10 @@
               "Title": "EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs",
               "RelativeDocumentMoniker": "EmployeesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T13:45:51.573Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-20T13:45:51.573Z"
             },
             {
               "$type": "Document",
@@ -505,11 +478,10 @@
               "Title": "CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs",
               "RelativeDocumentMoniker": "CategoriesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T09:24:25.785Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-20T09:24:25.785Z"
             },
             {
               "$type": "Document",
@@ -517,11 +489,10 @@
               "Title": "ServicesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs",
               "RelativeDocumentMoniker": "ServicesForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "ServicesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\ServicesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ServicesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T12:43:14.367Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-20T12:43:14.367Z"
             },
             {
               "$type": "Document",
@@ -529,11 +500,10 @@
               "Title": "CorpsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs",
               "RelativeDocumentMoniker": "CorpsForm.cs",
-              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "CorpsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\svetl\\source\\repos\\HotelSystem\\CorpsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CorpsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T09:00:07.224Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-06-20T09:00:07.224Z"
             }
           ]
         }
